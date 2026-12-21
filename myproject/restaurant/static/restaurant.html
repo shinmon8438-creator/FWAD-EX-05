@@ -1,0 +1,225 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NIKITHA RESTAURANT</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: whitesmoke;
+    }
+    header {
+      background-color: peru ;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #333;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      text-align: center;
+    }
+    nav a:hover {
+      background-color: #575757;
+    }
+    section {
+      padding: 40px;
+    }
+    .dishes, .chefs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    h2 {
+      text-align: center;
+      color: #000000;
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #333;
+      color: gray;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #17ebdd;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #16b698;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NIKITHA RESTAURANT</h1>
+  <p>Fresh. Delicious. Made with Love.</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#food">Foods</a>
+  <a href="#administration">Administration</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Home</h2>
+  <p style="text-align:center;">Welcome to NIKITHA RESTAURANT, where passion meets flavor! Indulge in a culinary adventure with our exquisitely crafted dishes, made with fresh, high-quality ingredients and a whole lot of love. Come, savor the moment and explore a world of delicious possibilities! </p>
+</section>
+
+<section id="food">
+  <h2>FOOD MENU</MENU></h2>
+  <div class="dishes">
+    <div class="card">
+      <img src="hyrabaed biryani.jpg" alt="Hyderabadi Biryani">
+      <h3>Hyderabadi Biryani</h3>
+      <p>Spicy and flavourful rice cooked with chicken or mutton.</p>
+    </div>
+    <div class="card">
+      <img src="butter chicken.jpg" alt="Butter Chicken">
+      <h3>Butter Chicken</h3>
+      <p>Chicken cooked in a rich, creamy tomato gravy.</p>
+    </div>
+    <div class="card">
+      <img src="dosa.jpg" alt="Dosa">
+      <h3>Masala Dosa</h3>
+      <p>Crispy dosa filled with spiced potato masala.</p>
+    </div>
+    <div class="card">
+      <img src="chole.jpg" alt="Chole Bhature">
+      <h3>Chole Bhature</h3>
+      <p>Spicy chickpea curry served with fluffy fried bread.</p>
+    </div>
+    <div class="card">
+      <img src="appam.jpg" alt="Appam and stew">
+      <h3>Appam and Stew</h3>
+      <p>Soft rice pancakes served with coconut-based stew.</p>
+    </div>
+    <div class="card">
+      <img src="kathi roll.jpg" alt="Kathi roll">
+      <h3>Kathi Roll</h3>
+      <p>Paratha roll filled with chicken, vegetables and sauces.</p>
+    </div>
+    <div class="card">
+      <img src="bhaji.jpg" alt="Pav Bhaji">
+      <h3>Pav Bhaji</h3>
+      <p>Spicy mashed vegetable curry with buttered bread.</p>
+    </div>
+    <div class="card">
+      <img src="dal.jpg" alt="Dal Baati Churma">
+      <h3>Dal Baati Churma</h3>
+      <p>Lentil curry, baked wheat balls and sweet churma.</p>
+    </div>
+    <div class="card">
+      <img src="kebab.jpg" alt="Galouti Kebab">
+      <h3>Galouti Kebab</h3>
+      <p>Famous soft and flavourful kebabs.</p>
+    </div>
+     <div class="card">
+      <img src="dhokla.jpg" alt="Dhokla">
+      <h3>Dhokla</h3>
+      <p>Soft, steamed and savoury gram flour snack.</p>
+    </div>
+  </div>
+</section>
+
+<section id="administration">
+  <h2>CHEFS</h2>
+  <div class="chefs">
+    <div class="card">
+      <img src="chef1.jpg" alt="Chef DAMU">
+      <h3>Chef DAMU</h3>
+      <p>Master of Italian cuisine.</p>
+    </div>
+    <div class="card">
+      <img src="chef2.jpg" alt="Chef PAARI">
+      <h3>Chef PAARI</h3>
+      <p>Japanese sushi and traditional food expert.</p>
+    </div>
+    <div class="card">
+      <img src="chef3.jpg" alt="Chef MADRAS AKKA">
+      <h3>Chef MADRAS AKKA</h3>
+      <p>American grill and dessert innovator.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-grid">
+    <div class="card contact-box">
+      <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+      <p><strong>Mobile</strong></p>
+      <a href="tel:6969">+91 xxxxxxxxxxx</a>
+    </div>
+    <div class="card contact-box">
+      <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+      <p><strong>Email</strong></p>
+      <a href="mailto:your.email@nikitharestaurant.com">@nikitharestaurant.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 NIKITHA RESTAURANT. All rights reserved.</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+    
+    if(name && email && message) {
+      alert(`Thank you, ${name}! We have received your message.`);
+      form.reset();
+    } else {
+      alert('Please fill in all fields before submitting.');
+    }
+  });
+</script>
+
+</body>
+</html>
